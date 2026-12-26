@@ -4,7 +4,6 @@ Reproducible numerical simulation benchmarks and controlled-tank CTD monitoring 
 
 > **Toward Intelligent Ocean Surveying: A Perception-Coupled Hierarchical Predictive Control Framework for Underactuated Autonomous Surface Vehicles**
 > Lihui Deng, Shimin Wang, Xusheng Shang, and Haibo Luo
-> *Manuscript submitted to Control Engineering Practice (under review).*
 
 ## Repository Structure
 
@@ -106,7 +105,6 @@ If you use this benchmark code or the controlled-tank CTD dataset, please cite:
   author       = {Deng, Lihui and Wang, Shimin and Shang, Xusheng and Luo, Haibo},
   title        = {Perception-Coupled Hierarchical Predictive Control for Underactuated ASVs: Simulation Benchmarks and 357-Day Controlled-Tank CTD Dataset},
   year         = {2026},
-  note         = {Submitted to Control Engineering Practice},
   howpublished = {\url{https://github.com/sm-ln/asv-perception-mpc-ctd}}
 }
 ```
